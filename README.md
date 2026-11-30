@@ -145,7 +145,7 @@ Tabla con los integrantes del equipo y las partes del proyecto que desarrolló c
 
 | Integrante | Usuario de GitHub | Rol en el Equipo | Módulos y Archivos Responsables |
 | :--- | :--- | :--- | :--- |
-| **Javier Castañeda Cotera** | `@<usuario-javier>` | Arquitecto C++ (POO y Lógica) | Diseño de clases, herencia, polimorfismo y gestión de memoria (`src/engine/include/Tareas.h`, `src/engine/include/Gestor_Tareas.h`). |
+| **Javier Castañeda Cotera** | `@javier2006s` | Arquitecto C++ (POO y Lógica) | Diseño de clases, herencia, polimorfismo y gestión de memoria (`src/engine/include/Tareas.h`, `src/engine/include/Gestor_Tareas.h`). |
 | **Jorge Adrián Pérez Fernández** | `@Adrian-623` | Puente C++/Python y Persistencia | Interoperabilidad con `ctypes` (`src/engine/cpp/BridgeDLL.cpp`), guardado/lectura en `tareas.txt` y documentación (`README.md`). |
 | **Sebastián Sánchez Escobar** | `@ssebastianse` | Desarrollador Frontend (Python) | Interfaz gráfica en `Tkinter`, formularios, filtros visuales y validación de datos (`src/gui/interfaz_tareas-v6.py`). |
 
