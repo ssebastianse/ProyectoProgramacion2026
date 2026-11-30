@@ -2,7 +2,7 @@ Markdown
 
 # Gestor de Tareas Híbrido (C++ + Python)
 
-Aplicación de escritorio para organizar actividades diarias y escolares. Combina la velocidad y el manejo de memoria de **C++** con una interfaz gráfica sencilla y amigable hecha en **Python**.
+Aplicación de escritorio para organizar actividades diarias y escolares. 
 
 ---
 
